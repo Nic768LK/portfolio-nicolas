@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { ProfileService } from '../services/profile.service';
 
 @Component({
   imports: [],
@@ -6,4 +7,7 @@ import { Component } from '@angular/core';
   styleUrl: './home.css',
   templateUrl: './home.html',
 })
-export class Home {}
+export class Home {
+  constructor(private profileService: ProfileService) {
+}
+}

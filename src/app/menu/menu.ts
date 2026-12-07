@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { MenuService } from '../services/menu.service';
 
 @Component({
   imports: [],
@@ -6,4 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './menu.css',
   templateUrl: './menu.html',
 })
-export class Menu {}
+export class Menu {
+  constructor(private MenuService: MenuService) {
+}
