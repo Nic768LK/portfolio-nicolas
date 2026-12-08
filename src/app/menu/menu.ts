@@ -9,4 +9,4 @@ import { MenuService } from '../services/menu.service';
 })
 export class Menu {
   constructor(private MenuService: MenuService) {
-}
+}}
