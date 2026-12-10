@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { Menu } from './menu';
+import { Menu } from '../models/menu';
 
 describe('Menu', () => {
   let service: Menu;

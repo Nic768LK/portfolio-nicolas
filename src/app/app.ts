@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { Menu } from './menu/menu';
+import { MenuComponent } from './menu/menu';
 import { Footer } from './footer/footer';
 
 @Component({
-  imports: [RouterOutlet, Menu, Footer],
+  imports: [RouterOutlet, MenuComponent, Footer],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
