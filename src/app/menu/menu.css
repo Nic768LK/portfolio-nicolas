@@ -1,3 +1,7 @@
+* {
+    text-decoration: none;
+}
+
 nav {
     box-shadow: 0 4px 17px #0000004d;
     background-color: white;
@@ -7,6 +11,7 @@ nav {
     align-items: center;
     justify-content: right;
     height: 70px;
+    
 }
 
 nav ul {
@@ -19,6 +24,7 @@ nav ul {
     top: 70px;
     background-color: white;
     width: 100%;
+    
 }
 
 nav ul.open {
