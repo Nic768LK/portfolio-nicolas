@@ -231,8 +231,54 @@
     font-size: 20px;
 }
 
+/*box contact */
+
+.contact {
+    background-color: var(--color-black-1);
+    padding: 30px;
+}
+
+.contact .box{
+    max-width: 880px;
+}
+
+.contact .box h2,
+.contact .box h3 {
+    color: #fff;
+}
+
+.contact .box .contacts {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.contact .box .contacts a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: var(--color-pink-1);
+    height: 50px;
+    color: #fff;
+    border-radius: 35px;
+    min-width: 200px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.contact .box .contacts a:hover {
+    background-color: #f42771bf;
+}
+
+.contact .box .contacts a span {
+    font-size: 35px;
+    margin-right: 5px;
+}
 
 
+/*------------------------------------------------------------*/
 
 @media (min-width: 768px) {
     .about .box {
@@ -260,6 +306,8 @@
     .projects .box .project.reverse {
         flex-direction: row;
     }
+
+    
 
 
 }

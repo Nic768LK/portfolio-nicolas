@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { ProfileService } from '../services/profile.service';
+import { Profile } from '../models/profile';
 
 @Component({
   imports: [],
@@ -8,6 +9,12 @@ import { ProfileService } from '../services/profile.service';
   templateUrl: './home.html',
 })
 export class Home {
-  constructor(private profileService: ProfileService) {
-}
+  constructor(private profileService: ProfileService) {}
+
+    profile?: Profile
+
+    ngOnInit() {
+      this.profile = this.profileService.getProfile();
+    }
+
 }
